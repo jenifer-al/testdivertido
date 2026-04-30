@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+   
+    <title>Test divertido</title>
+</head>
+<body class="container mx-auto w-4/5">
+    
+    <h1 class=" text-2xl  text-teal-600 font-bold my-4" >TEST DIVERTIDO</h1>
+
+    <p id="p-1">1.Ordena estos animales en orden de preferencia </p>
+
+    <blockquote class="w-2/3 ml-8">
+
+     <p class="flex flex-row mb-2 ">
+
+    <label class="flex-1" id= "Vaca" for="vaca-value">vaca:  </label> 
+    <input class="border border-teal-800 pl-4 flex-1 rounded-sm  " type="number" id="vaca-value" min="1" max="5" size="5">
+
+     </p> 
+     
+      <p class="flex flex-row mb-2">
+         <label class="flex-1"  id="tigre" for="tigre-value">Tigre: </label>
+         <input class="border   border-teal-800 pl-4 flex-1  rounded-sm  " id="tigre-value" type="number"  min="1" max="5" size="5">
+      </p>
+
+      <p class="flex flex-row mb-2">
+         <label class="flex-1"   id="oveja" for="oveja-value">Oveja: </label>
+         <input  class="border   border-teal-800 pl-4 flex-1   rounded-sm "  id="oveja-value" type="number"  min="1" max="5" size="5">
+      </p>
+
+       <p class="flex flex-row mb-2">
+         <label  class="flex-1"     id="caballo" for="caballo-value">Caballo: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1  rounded-sm  " id="caballo-value" type="number"  min="1" max="5" size="5">
+      </p>
+
+        <p class="flex flex-row mb-2 ">
+         <label class="flex-1"     id="mono" for="mono-value">Mono: </label>
+         <input  class="  border   border-teal-800 pl-4 flex-1  rounded-sm   " id="mono-value" type="number"  min="1" max="5" size="5">
+      </p>
+
+      </blockquote> 
+
+      <p id="p-2">2. Escribe una palabra que describa lo siguiente:</p>
+
+        <blockquote class="w-2/3 ml-8 p-4">
+      <p class="flex flex-row mb-2 ">
+         <label class="flex-1"     id="perro" for="perro-value">Perro: </label>
+         <input  class="  border   border-teal-800 pl-4 flex-1  rounded-sm  "  id="perro-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2">
+         <label class="flex-1"     id="gato" for="gato-value">Gato: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1  rounded-sm  " id="gato-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2 ">
+         <label  class="flex-1"   id="rata" for="rata-value">Rata: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1  rounded-sm  " id="rata-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2 ">
+         <label class="flex-1"  id="cafe" for="cafe-value">Café: </label>
+         <input  class="  border   border-teal-800 pl-4 flex-1  rounded-sm  "  id="cafe-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2 ">
+         <label  class="flex-1"  id="mar" for="mar-value">Mar: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1  rounded-sm  "    id="mar-value" type="text">
+      </p>
+
+       </blockquote>
+   <p id="p-3">3. Indica alguien importante para tí, que te sugiera este color:</p>
+   <blockquote class="w-2/3 ml-8 ">
+      <p class="flex flex-row mb-2 ">
+         <label  class="flex-1"    id="amarillo" for="amarillo-value">Amarillo: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1  rounded-sm  "  id="amarillo-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2  ">
+         <label class="flex-1"  id="naranja" for="naranja-value">Naranja: </label>
+         <input  class="  border   border-teal-800 pl-4 flex-1  rounded-sm  "   id="naranja-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2  ">
+         <label  class="flex-1"     id="blanco" for="blanco-value">Blanco: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1   rounded-sm  "  id="blanco-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2  ">
+         <label  class="flex-1"     id="rojo" for="rojo-value">Rojo: </label>
+         <input class="  border   border-teal-800 pl-4 flex-1  rounded-sm  " id="rojo-value" type="text">
+      </p>
+      <p class="flex flex-row mb-2  ">
+         <label class="flex-1"     id="verde" for="verde-value">Verde: </label>
+         <input  class="  border   border-teal-800 pl-4 flex-1 rounded-b-sm "  id="verde-value" type="text">
+      </p>
+   </blockquote> 
+    <p class="mt-4">
+      <button class=" border  rounded-sm   border-teal-800 bg-teal-800 text-white px-4 py-[0.5] font-bold" type="button" onclick="calcular()"> 
+         resultados 
+      </button>
+   </p>
+   
+      
+
+
+      <script src="js/test.js"></script>
+
+</body>
+</html>
